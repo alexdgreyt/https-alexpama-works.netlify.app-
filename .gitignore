@@ -1,0 +1,8 @@
+# Private research, not part of the website
+reports/
+research_notes/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,871 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Pama | Art Director & Multimedia Designer</title>
+<meta name="description" content="Alex Pama is an Art Director and Multimedia Designer building brands that move, across identity, motion, 3D and digital. Based in the Philippines, open to full-time, freelance and contract roles.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111'/%3E%3Ctext x='32' y='43' font-family='Inter,Helvetica,Arial,sans-serif' font-size='30' font-weight='600' text-anchor='middle' fill='%23fff' letter-spacing='-1'%3EAP%3C/text%3E%3C/svg%3E">
+<!-- Link previews (WhatsApp, LinkedIn, Messenger, X). If the site address changes, update https://alexpama-studio.netlify.app below. -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alexpama-studio.netlify.app/">
+<meta property="og:site_name" content="Alex Pama">
+<meta property="og:title" content="Alex Pama | Art Director & Multimedia Designer">
+<meta property="og:description" content="Brands that move. Identity, motion, 3D and digital work by Alex Pama.">
+<meta property="og:image" content="https://alexpama-studio.netlify.app/images/lgu/logo-stripes.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Leoger Alexander Pama","alternateName":"Alex Pama","jobTitle":"Art Director & Multimedia Designer","sameAs":["https://www.behance.net/alexdgreat"]}</script>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff; --fg:#0b0b0b; --mute:#6e6c67; --line:#e4e2dd;
+    --pad:clamp(18px,1.6vw,28px);
+    --serif:"Inter",system-ui,sans-serif;
+    --sans:"Inter",system-ui,sans-serif;
+    /* Motion tokens */
+    --e1:cubic-bezier(.22,1,.36,1);    /* primary */
+    --e2:cubic-bezier(.76,0,.24,1);    /* secondary */
+    --ease:var(--e1);
+    --t-hover:.2s; --t-nav:.3s; --t-text:.55s; --t-img:.65s; --t-reveal:.75s; --t-page:.6s;
+    --rise:24px; --stagger:80ms;
+  }
+  @media(max-width:820px){:root{--rise:14px;--stagger:50ms}}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--fg);font-family:var(--sans);font-size:13px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  /* Underline that draws in from the left */
+  a.u,nav a:not(.mark),.pj-bar button{background:linear-gradient(currentColor,currentColor) no-repeat 0 100%/0 1px;transition:background-size var(--t-nav) var(--e1),color var(--t-hover) ease-out,opacity var(--t-hover) ease-out}
+  nav a.on{background-size:100% 1px}
+  a.u:focus-visible,nav a:not(.mark):focus-visible,.pj-bar button:focus-visible{background-size:100% 1px}
+  @media(hover:hover){
+    a.u:hover,nav a:not(.mark):hover,.pj-bar button:hover{background-size:100% 1px}
+  }
+  ul{list-style:none}
+
+  /* Nav */
+  nav{position:fixed;inset:0 0 auto;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:20px var(--pad);mix-blend-mode:difference;color:#fff}
+  nav .l,nav .r{display:flex;gap:24px;font-size:12px}
+  nav .r{justify-content:flex-end}
+  nav .mark{font-family:var(--serif);font-size:17px;font-weight:500;letter-spacing:-.02em}
+  nav .mark sup{font-size:9px;font-family:var(--sans);margin-left:1px}
+  nav a:not(.mark){padding-bottom:3px}
+  html.js nav{animation:navIn var(--t-reveal) var(--e1) both}
+  @keyframes navIn{from{opacity:0;transform:translateY(-8px)}}
+
+  /* Intro */
+  .intro{padding:clamp(140px,14vw,200px) var(--pad) 0}
+  .eyebrow{font-size:12px;color:var(--mute);margin-bottom:18px}
+  .statement{font-family:var(--serif);font-weight:500;font-size:clamp(36px,5.4vw,86px);line-height:1.04;letter-spacing:-.04em;max-width:16.5em}
+  .statement em{font-style:normal;font-synthesis:none}
+
+  /* Right-column info */
+  .info{display:grid;grid-template-columns:1fr 1fr;padding:clamp(48px,5vw,72px) var(--pad) 0}
+  .info > .col{grid-column:2}
+  .lede{font-size:14px;line-height:1.6;max-width:44em;margin-bottom:48px}
+  .lede p + p{margin-top:1em}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px 24px}
+  .k{color:var(--mute);font-size:12px;margin-bottom:10px;display:block}
+  .grid p,.grid li{font-size:13px;line-height:1.5}
+  .grid p + p{margin-top:16px}
+  .muted{color:var(--mute)}
+  @media(max-width:860px){.info{grid-template-columns:1fr}.info > .col{grid-column:1}}
+  @media(max-width:520px){.grid{grid-template-columns:1fr}}
+
+  /* Selected work: a centred index of names; the hovered project's image fills the background */
+  .works{position:relative;margin-top:clamp(80px,9vw,120px);background:var(--bg);overflow:clip}  /* keeps the sticky image from spilling into Experience */
+  /* One fixed, full-screen image per project, pinned while the list scrolls past */
+  .works-bg{position:sticky;top:0;height:100vh;height:100svh;margin-bottom:-100vh;margin-bottom:-100svh;z-index:0;pointer-events:none;overflow:hidden}
+  .works-bg > div{position:absolute;inset:0;opacity:0;z-index:0}
+  .works-bg > div.on{opacity:1;z-index:1}
+  .works-bg > div.out{opacity:0;z-index:2;transition:opacity .8s cubic-bezier(.45,0,.55,1)}
+  .works-bg img,.works-bg .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  /* Padding lets the first and last names reach the middle of the screen */
+  .works-list{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;font-size:clamp(40px,6.4vw,100px);padding:calc(50vh - .62em) var(--pad);text-align:center}
+  .works-list li{padding:.12em 0}
+  /* Names are hidden: they only set the scroll rhythm that switches the images */
+  .works-list{visibility:hidden}
+  .works.live{cursor:pointer}
+  /* Cursor label: "Open <project>" follows the pointer over the image */
+  .wcur{position:fixed;left:0;top:0;z-index:20;pointer-events:none;padding:9px 14px;border-radius:999px;background:#fff;color:#0b0b0b;font-size:12px;line-height:1;white-space:nowrap;opacity:0;transform:translate3d(-50%,-50%,0) scale(.85);transition:opacity var(--t-hover) ease-out,scale var(--t-nav) var(--e1)}
+  .wcur.show{opacity:1}
+  @media(hover:hover) and (pointer:fine){.works.live.cur{cursor:none}}
+  .works:focus-visible{outline:none}
+  .works:focus-visible .works-bg{outline:1px solid #fff;outline-offset:-12px}
+  .wk{display:block;border:0;background:none;color:var(--fg);cursor:pointer;font-family:"GT Super Display",Georgia,serif;font-size:1em;font-weight:300;font-style:normal;letter-spacing:-.02em;line-height:1;padding:0 .06em}
+  .wk.on{font-style:italic;color:#fff}
+  .wk:focus-visible{outline:1px solid currentColor;outline-offset:6px}
+
+  /* Placeholder art (shown until a real image is set in the WORK list below) */
+  .ph{display:grid;place-items:center}
+  .ph .w{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.4vw,52px);letter-spacing:-.035em;color:rgba(242,240,235,.88);position:relative;z-index:1;text-align:center;line-height:1}
+  .ph .w small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:rgba(242,240,235,.55);margin-top:14px}
+  .p1{background:radial-gradient(120% 80% at 30% 20%,#3a3530,#121110 70%)}
+  .p2{background:linear-gradient(160deg,#d9d4cb,#9c968c)} .p2 .w{color:#1a1917} .p2 .w small{color:rgba(26,25,23,.6)}
+  .p3{background:radial-gradient(90% 90% at 70% 80%,#40362c,#14110e 70%)}
+  .p4{background:linear-gradient(200deg,#2b2f2c,#0f1110)}
+  .p5{background:linear-gradient(170deg,#bfb6a8,#6f675c)} .p5 .w{color:#141311} .p5 .w small{color:rgba(20,19,17,.6)}
+  .p6{background:radial-gradient(100% 70% at 50% 0%,#33302d,#0d0d0d 75%)}
+  .ph::after{content:"";position:absolute;inset:0;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+  /* Sections below */
+  section.block{display:grid;grid-template-columns:1fr 1fr;padding:clamp(110px,11vw,160px) var(--pad) 0}
+  section.block > .side{font-size:12px;color:var(--mute)}
+  section.block h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,2.6vw,40px);letter-spacing:-.03em;line-height:1.1;margin-bottom:32px}
+  @media(max-width:860px){section.block{grid-template-columns:1fr}section.block > .side{margin-bottom:14px}}
+
+  /* Experience rows */
+  .exp{border-top:1px solid var(--line)}
+  .job{border-bottom:1px solid var(--line)}
+  .job button:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+  .job button{all:unset;cursor:pointer;display:grid;grid-template-columns:96px 1fr 1fr 18px;gap:16px;width:100%;padding:16px 0;align-items:baseline}
+  .job .y{color:var(--mute);font-variant-numeric:tabular-nums}
+  .job .c{font-weight:500}
+  .job .r{color:var(--mute)}
+  .job .pl{text-align:right;color:var(--mute);transition:transform .35s var(--ease)}
+  .job.open .pl{transform:rotate(45deg)}
+  .job .b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+  .job.open .b{grid-template-rows:1fr}
+  .job .b > div{overflow:hidden}
+  .job ul{padding:0 0 20px 112px;color:#3a3936}
+  .job li{position:relative;padding-left:18px;margin-bottom:6px}
+  .job li::before{content:"";position:absolute;left:2px;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--mute)}
+  @media(max-width:620px){.job button{grid-template-columns:70px 1fr 18px;row-gap:2px}.job .r{display:block;grid-column:2;grid-row:2;color:var(--mute)}.job .pl{grid-column:3;grid-row:1}.job ul{padding-left:86px}}
+
+  .rows > div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+  .rows > div:first-child{border-top:1px solid var(--line)}
+  .rows span:last-child{color:var(--mute);text-align:right}
+
+  .comp{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 24px}
+  @media(max-width:620px){.comp{grid-template-columns:1fr 1fr}}
+
+  /* Contact */
+  .contact{padding:clamp(140px,14vw,220px) var(--pad) clamp(90px,9vw,140px)}
+  .contact .statement{max-width:12em}
+  .contact .statement a{border-bottom:1px solid rgba(11,11,11,.3);transition:border-color .2s}
+  .contact .statement a:hover{border-color:var(--fg)}
+
+  footer{display:flex;justify-content:space-between;padding:22px var(--pad);font-size:12px}
+  /* Contact */
+  .ct{display:grid;grid-template-columns:1fr minmax(0,38.5%);gap:var(--pad);padding:clamp(140px,14vw,200px) var(--pad) 0;align-items:start}
+  .ct .eyebrow{display:block;margin-bottom:14px}
+  .ct .big{font-size:clamp(30px,3.4vw,54px);line-height:1.12;letter-spacing:-.035em;font-weight:500}
+  .ct .big + .big{margin-top:.55em}
+  .ct .big a{transition:opacity .2s}
+  .ct .big a:hover{opacity:.6}
+  .ct-img{position:relative;aspect-ratio:2/3;overflow:hidden;background:#f2f1ee}
+  .ct-img > *{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  @media(max-width:820px){.ct{grid-template-columns:1fr}.ct-img{aspect-ratio:4/5;margin-top:40px}}
+
+  footer{align-items:end}
+  footer .r{text-align:right}
+
+  /* Scroll reveal: .fade = one element, .stagger = its children in sequence. Hidden only when JS runs. */
+  html.js .fade,html.js .stagger > *{opacity:0;transform:translateY(var(--rise));transition:opacity var(--t-reveal) var(--e1) var(--d,0ms),transform var(--t-reveal) var(--e1) var(--d,0ms)}
+  html.js .fade.in,html.js .stagger.in > *{opacity:1;transform:none}
+  html.js .ct-img > *{transform:scale(1.06);transition:transform 1.4s var(--e1)}
+  html.js .ct-img.in > *{transform:none}
+
+  /* Project detail panel */
+  .pj{position:fixed;inset:0;z-index:30;background:var(--bg);overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(var(--rise));transition:opacity var(--t-page) var(--e1),transform var(--t-page) var(--e1),visibility 0s var(--t-page)}
+  .pj.open{opacity:1;visibility:visible;transform:none;transition:opacity var(--t-page) var(--e1),transform var(--t-page) var(--e1)}
+  .pj-body{transition:opacity .28s ease-out}
+  .pj-body.swap{opacity:0}
+  .pj img.lz{opacity:0;transition:opacity var(--t-img) var(--e1)}
+  .pj img.lz.ld{opacity:1}
+  .pj-bar{position:sticky;top:0;z-index:2;height:60px;margin-bottom:-60px;display:grid;grid-template-columns:1fr auto;align-items:center;padding:0 var(--pad);font-size:12px;mix-blend-mode:difference;color:#fff}
+  .pj-bar .act{display:flex;justify-content:flex-end;gap:24px}
+  .pj-bar button{border:0;font:inherit;color:inherit;cursor:pointer;padding:0 0 2px}
+  /* Case study layout */
+  .cs-hero{position:relative;aspect-ratio:16/8;overflow:hidden;background:#f2f1ee}
+  .cs-head{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding:clamp(48px,6vw,90px) var(--pad) 0}
+  .cs-head h2{font-size:clamp(34px,4.2vw,66px);font-weight:500;letter-spacing:-.04em;line-height:1.04;margin-top:14px;max-width:13em}
+  .cs-intro{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding:clamp(48px,6vw,80px) var(--pad) 0}
+  .cs-intro > div{grid-column:2}
+  .pj-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:28px}
+  .pj-meta p{font-size:13px}
+  .pj-list{font-size:14px;line-height:1.6;color:#3a3936}
+  .pj-list li{position:relative;padding-left:18px;margin-bottom:8px}
+  .pj-list li::before{content:"";position:absolute;left:2px;top:.66em;width:5px;height:5px;border-radius:50%;background:var(--mute)}
+  .pj-link{display:inline-block;margin-top:24px;font-size:13px;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+  .cs-gallery{padding-top:clamp(70px,9vw,140px)}
+  .cs-b{position:relative;margin:0 auto clamp(70px,9vw,140px);padding:0 var(--pad)}
+  .cs-b .n{position:absolute;right:var(--pad);top:0;font-size:11px;color:var(--mute);font-variant-numeric:tabular-nums}
+  .cs-b .fr{position:relative;overflow:hidden;background:#f2f1ee}
+  .cs-b .fr > *,.cs-hero > *{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .cs-full{padding:0}.cs-full .fr{aspect-ratio:16/8}.cs-full .n{right:var(--pad);top:-22px}
+  .cs-wide .fr{width:78%;margin:0 auto;aspect-ratio:16/9}
+  .cs-center .fr{width:40%;margin:0 auto;aspect-ratio:4/5}
+  .cs-left .fr{width:58%;aspect-ratio:4/3}
+  .cs-right .fr{width:42%;margin-left:auto;margin-right:6%;aspect-ratio:4/5}
+  .cs-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}
+  .cs-pair .fr{aspect-ratio:3/4}
+  .cs-ph{display:grid;place-items:end start;padding:16px}
+  .cs-ph span{position:relative;z-index:1;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(242,240,235,.55)}
+  .cs-ph.p2 span,.cs-ph.p5 span{color:rgba(20,19,17,.55)}
+  .cs-b .fr.img,.cs-hero.img{aspect-ratio:auto!important;background:none}
+  .cs-b .fr.img > img,.cs-hero.img > img{position:static;display:block;height:auto}
+  .cs-text{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad)}
+  .cs-text p,.pj-copy p{grid-column:2;font-size:15px;line-height:1.65;color:#3a3936;max-width:36em}
+  .pj-copy{margin-bottom:32px}
+  .cs-quote p{font-size:clamp(30px,4vw,60px);font-weight:500;letter-spacing:-.035em;line-height:1.08;max-width:16em}
+
+  .cs-next{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);outline:none;padding:clamp(40px,5vw,70px) var(--pad) clamp(60px,7vw,100px);cursor:pointer;background:none;color:inherit;font:inherit}
+  .cs-next .k{margin-bottom:8px}
+  .cs-next:focus-visible b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.12em}
+  .pj-foot{display:flex;justify-content:space-between;padding:22px var(--pad);font-size:12px;border-top:1px solid var(--line)}
+  .cs-next b{display:block;font-size:clamp(34px,5vw,80px);font-weight:500;letter-spacing:-.04em;line-height:1.02;transition:transform var(--t-img) var(--e1)}
+  @media(hover:hover){.cs-next:hover b{transform:translateX(10px)}}
+  .pj-link{transition:opacity var(--t-hover) ease-out}
+  @media(hover:hover){.pj-link:hover{opacity:.6}}
+  .pj-bar button{white-space:nowrap}
+  @media(max-width:560px){.pj-bar .act{gap:16px}}
+  @media(max-width:820px){.cs-head,.cs-intro{grid-template-columns:1fr}.cs-intro > div{grid-column:1}.pj-meta{grid-template-columns:1fr 1fr}
+    .cs-wide .fr,.cs-center .fr,.cs-left .fr,.cs-right .fr{width:100%;margin:0}
+    .cs-text{grid-template-columns:1fr}.cs-text p{grid-column:1}}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    html.js .fade,html.js .stagger > *,.pj,.pj img.lz{opacity:1;transform:none}
+    .pj:not(.open){opacity:0}
+  }
+
+  /* Skip link: hidden until a keyboard user tabs to it */
+  .skip{position:fixed;left:12px;top:12px;z-index:1000;padding:10px 14px;background:#111;color:#fff;font-size:13px;border-radius:4px;transform:translateY(-200%);transition:transform .2s}
+  .skip:focus{transform:none;outline:none}
+  a:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+  a.u:focus-visible,nav a:focus-visible{outline:none}
+  /* Closing call to action (main page) */
+  .cta{display:grid;grid-template-columns:1fr minmax(0,38.5%);gap:var(--pad);padding:clamp(110px,11vw,170px) var(--pad) 0;align-items:end}
+  .cta .eyebrow{display:block;margin-bottom:14px}
+  .cta .big{font-size:clamp(30px,3.4vw,54px);line-height:1.12;letter-spacing:-.035em;font-weight:500}
+  .cta .big a{display:inline-flex;gap:.35em;align-items:baseline;transition:opacity .2s}
+  .cta .big a span{display:inline-block;transition:transform var(--t-hover) var(--e1)}
+  .cta .big a:hover{opacity:.6}
+  .cta .big a:hover span{transform:translateX(.18em)}
+  .cta p.sub{font-size:14px;line-height:1.55;color:#6b6b6b;max-width:34ch}
+  @media(max-width:820px){.cta{grid-template-columns:1fr;gap:18px}}
+  /* Case study reading progress */
+  .pj-prog{position:fixed;left:0;top:0;height:2px;width:100%;z-index:31;background:var(--fg);transform-origin:0 50%;transform:scaleX(0);pointer-events:none;opacity:0;transition:opacity .3s}
+  .pj.open ~ .pj-prog{opacity:1}
+
+  /* Hero subline (Wolff Olins: idea on top, facts below) */
+  .intro .sub-h{margin-top:clamp(18px,2vw,28px);font-size:clamp(17px,1.5vw,22px);line-height:1.45;letter-spacing:-.01em;max-width:34em;color:#3a3936}
+  /* Working principles under the bio */
+  .principles{list-style:none;padding:0;margin:clamp(22px,2.4vw,34px) 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad);border-top:1px solid var(--line);padding-top:16px}
+  .principles b{display:block;font-weight:500;font-size:14px;margin-bottom:4px}
+  .principles span{display:block;font-size:13px;line-height:1.5;color:var(--mute)}
+  @media(max-width:820px){.principles{grid-template-columns:1fr;gap:14px}}
+  /* Selected works caption: title and one-line tagline on every image, readable on touch too */
+  .wcap{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(20px,3vw,40px);z-index:2;color:#fff;display:flex;flex-direction:column;gap:4px;text-shadow:0 1px 14px rgba(0,0,0,.35)}
+  .wcap b{font-weight:500;font-size:clamp(18px,1.6vw,24px);letter-spacing:-.02em}
+  .wcap span{font-size:14px;opacity:.9;max-width:36em}
+  .works-bg > div::after{content:"";position:absolute;inset:auto 0 0 0;height:35%;background:linear-gradient(to top,rgba(0,0,0,.38),transparent);z-index:1;pointer-events:none}
+  /* Case-study claim headings (Wolff Olins) as labels beside the text (Pentagram) */
+  .cs-text h3{grid-column:1;margin:0;font-size:clamp(18px,1.7vw,26px);font-weight:500;letter-spacing:-.025em;line-height:1.15;max-width:14em}
+  .cs-text h3 + p{margin-top:0}
+  @media(max-width:820px){.cs-text h3{grid-column:1;margin-bottom:12px}}
+  /* Credits block (Pentagram fields, Buck grouping by role) */
+  .cs-credits{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);border-top:1px solid var(--line);padding-top:clamp(28px,3vw,44px)}
+  .cs-credits dl{grid-column:2;display:grid;grid-template-columns:120px 1fr;gap:10px 16px;margin:0;font-size:14px;line-height:1.5}
+  .cs-credits dt{color:var(--mute)}
+  .cs-credits dd{margin:0}
+  @media(max-width:820px){.cs-credits{grid-template-columns:1fr}.cs-credits dl{grid-column:1}}
+  /* Closing call to action, same on every case study (Wolff Olins) */
+  .cs-cta{display:grid;grid-template-columns:1fr 1fr;gap:var(--pad);padding:clamp(40px,5vw,70px) var(--pad) 0}
+  .cs-cta a{grid-column:2;font-size:clamp(18px,1.6vw,24px);letter-spacing:-.02em;font-weight:500}
+  .cs-cta a:hover{opacity:.6}
+  @media(max-width:820px){.cs-cta{grid-template-columns:1fr}.cs-cta a{grid-column:1}}
+  .cs-next .t{display:block;margin-top:10px;font-size:15px;color:var(--mute);font-weight:400;letter-spacing:0}
+
+  /* Work-first main page */
+  .info{padding-top:clamp(110px,11vw,160px)}
+  .info > .side{font-size:12px;color:var(--mute);grid-column:1;grid-row:1}
+  .info > .col{grid-row:1}
+  @media(max-width:860px){.info > .side{grid-row:auto;margin-bottom:14px}.info > .col{grid-row:auto}}
+  .principles li b{margin:0}
+  .grid .clients{grid-column:1 / -1}
+  .oneline{font-size:13px;line-height:1.6;max-width:40em}
+  .more summary{list-style:none;cursor:pointer;display:inline-flex;gap:10px;font-size:13px;padding:6px 0;border-bottom:1px solid var(--line)}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+  .more[open] summary span{display:inline-block;transform:rotate(45deg)}
+  .more .comp{margin-top:32px}
+
+  /* Selected works, framed: the image sits inside white space, with a label in each corner (Pentagram: text off the image; Buck: inset media) */
+  .works-bg > div{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);padding:clamp(76px,10vh,104px) var(--pad) clamp(40px,7vh,72px);background:var(--bg);color:var(--fg)}
+  .works-bg > div.out{transition:opacity .3s ease}
+  .works-bg > div::after{display:none}
+  .works-bg .wf{grid-column:1;grid-row:1;position:relative;overflow:hidden;background:var(--line)}
+  .wc-n,.wc-m,.wc-l{font-size:13px;line-height:1.3;color:var(--mute);font-variant-numeric:tabular-nums}
+  .wc-n{grid-column:1;grid-row:1}
+  .wc-m{grid-column:2;grid-row:1;justify-self:end}
+  .wc-t{grid-column:1;grid-row:3;font-size:13px;line-height:1.4;color:var(--mute);min-width:0}
+  .wc-t b{display:block;font-weight:500;font-size:clamp(17px,1.5vw,22px);letter-spacing:-.02em;color:var(--fg)}
+  .wc-l{grid-column:2;grid-row:3;align-self:end;justify-self:end;white-space:nowrap}
+  .works.live .on .wc-l{color:var(--fg)}
+  .wcap{display:none}
+  .works:focus-visible .works-bg{outline:none}
+  .works:focus-visible .on .wf{outline:2px solid var(--fg);outline-offset:4px}
+  @media(max-width:620px){.works-bg > div{padding:72px var(--pad) 40px}}
+  /* Phones only (600px and narrower): a simple stacked list, image then name, no empty screen space */
+  .wm{display:none}
+  @media(max-width:600px){
+    .works-bg{position:relative;height:auto;margin-bottom:0;pointer-events:auto;overflow:visible;display:flex;flex-direction:column;gap:clamp(40px,9vw,64px);padding:8px var(--pad) 0}
+    .works-bg > div,.works-bg > div.out{position:relative;inset:auto;opacity:1;z-index:auto;padding:0;transition:none;grid-template-rows:auto auto;row-gap:12px}
+    .works-bg .wf{aspect-ratio:16/10}
+    .works-list{display:none}
+    .works.live{cursor:auto}
+    .wm{display:flex;grid-row:2;justify-content:space-between;gap:16px;margin:0;font-size:13px;line-height:1.3;color:var(--mute)}
+    .wm b{font-weight:500;color:var(--fg)}
+    .works-bg > div:has(.wm) {cursor:pointer}
+  }
+  /* Case study frames match the Selected Works frame */
+  .pj-body{display:flow-root}
+  .cs-hero{margin:clamp(76px,10vh,104px) var(--pad) 0}
+  .cs-full{padding:0 var(--pad)}
+  @media(max-width:620px){.cs-hero{margin-top:72px}}
+
+  /* Case-study overlay: freeze the page behind it */
+  body.lock{overflow:hidden}
+  /* Slower pacing: each project holds the frame for about half a screen of scrolling */
+  .works-list li{padding:calc(25vh - .5em) 0}
+  /* Clear 2px keyboard focus ring */
+  a:focus-visible,button:focus-visible{outline-width:2px}
+
+  /* Landing: artwork trail that follows the cursor */
+  .intro{position:relative}
+  .intro > *:not(.trail){position:relative;z-index:2}
+  .trail{position:absolute;inset:0 0 -12vw 0;z-index:1;pointer-events:none;overflow:hidden}
+  .trail img{position:absolute;left:0;top:0;width:clamp(150px,15vw,250px);height:auto;border-radius:2px;will-change:transform,opacity;
+    transform:translate(-50%,-50%) translate(var(--x),var(--y)) rotate(var(--r)) scale(.6);opacity:0;
+    transition:transform .7s var(--e1),opacity .35s ease-out}
+  .trail img.in{transform:translate(-50%,-50%) translate(var(--x),var(--y)) rotate(var(--r)) scale(1);opacity:1}
+  .trail img.out{transform:translate(-50%,-50%) translate(var(--x),calc(var(--y) + 30px)) rotate(var(--r)) scale(.85);opacity:0;transition:transform .7s var(--e1),opacity .45s ease-in}
+  @media (hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.trail{display:none}}
+
+  /* Nav hover: no underline; hovering a link dims the others */
+  nav a:not(.mark),nav a.on,nav a:not(.mark):hover,nav a:not(.mark):focus-visible{background:none!important}
+  nav a{transition:opacity .25s ease-out}
+  nav:has(a:hover) a:not(:hover),nav:not(:has(a:hover)):has(a:focus-visible) a:not(:focus-visible){opacity:.3}
+  nav a:hover{opacity:1!important}
+  @media (prefers-reduced-motion:reduce){nav a{transition:none}}
+
+  /* Project bar: same hover as the nav, no underline */
+  .pj-bar button,.pj-bar button:hover,.pj-bar button:focus-visible{background:none!important}
+  .pj-bar > span,.pj-bar button{transition:opacity .25s ease-out}
+  .pj-bar:has(button:hover) :is(.pj-bar > span,button):not(:hover),.pj-bar:not(:has(button:hover)):has(button:focus-visible) :is(.pj-bar > span,button):not(:focus-visible){opacity:.3}
+  .pj-bar button:hover{opacity:1!important}
+  @media (prefers-reduced-motion:reduce){.pj-bar > span,.pj-bar button{transition:none}}
+
+  /* Selected works label above the section, top-right on white */
+  .works-head{display:flex;justify-content:flex-start;padding:clamp(80px,9vw,120px) var(--pad) 0}
+  .works-head .k{margin:0 0 14px}
+  .works-head + .works{margin-top:0}
+
+  /* Footer */
+  .of{display:block;background:#0b0b0b;color:#f4f3ef;margin-top:clamp(80px,9vw,140px);padding:clamp(28px,3vw,44px) var(--pad) 22px;font-size:14px;line-height:1.55}
+  .of a{color:inherit;transition:opacity .25s ease-out}
+  .of-mark{font-weight:500;font-size:clamp(56px,6.6vw,110px);line-height:.92;letter-spacing:-.055em}
+  .of-mark sup{font-size:.38em;font-weight:400;vertical-align:top;position:relative;top:.06em;margin-left:.02em;letter-spacing:0}
+  .of-grid{display:grid;grid-template-columns:16% 34% 33% 1fr;margin-top:clamp(48px,5vw,80px)}
+  .of-h{display:block;color:#6e6c67;margin-bottom:clamp(18px,2vw,28px)}
+  .of-col a,.of-col span.t{display:table}
+  .of-nav{grid-column:1/3;display:grid;grid-template-columns:16fr 34fr}
+  .of-nav .of-h{grid-column:1/-1}
+  .of-grid:has(a:hover) a:not(:hover){opacity:.35}
+  .of-bot{display:flex;justify-content:space-between;margin-top:clamp(48px,5vw,80px);font-size:12px;color:#6e6c67}
+  .of-bot a:hover{color:#f4f3ef}
+  @media(max-width:860px){.of-grid{grid-template-columns:1fr 1fr;row-gap:36px}.of-nav{grid-column:1/-1;grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.of-grid{grid-template-columns:1fr}}
+  @media (prefers-reduced-motion:reduce){.of a{transition:none}}
+  .of-pj{margin-top:0}
+</style>
+<style>
+  /* Page transition between Home and Contact */
+  body{transition:opacity .28s ease-out}
+  body.leaving{opacity:0}
+  @media (prefers-reduced-motion:reduce){body{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+
+<nav>
+  <div class="l"><a class="u" href="#work">Work</a><a class="u" href="#experience">Experience</a></div>
+  <a class="mark" href="#top">Alex Pama<sup>®</sup></a>
+  <div class="r"><a class="on" href="#about">About</a><a class="u" href="contact.html">Contact</a></div>
+</nav>
+
+<header class="intro" id="top">
+  <div class="trail" id="trail" aria-hidden="true"></div>
+  <div class="eyebrow fade">Who I Am</div>
+  <h1 class="statement fade">Brands that move.</h1>
+  <p class="sub-h fade">I'm Alex Pama, an Art Director and Multimedia Designer in the Philippines, building identities that work as hard in motion as they do standing still.</p>
+</header>
+
+<div class="works-head fade"><span class="k">Selected works</span></div>
+<section class="works" id="work" aria-label="Selected work" role="link" tabindex="0">
+  <div class="works-bg" id="works-bg" aria-hidden="true"></div>
+  <ul class="works-list" id="works-list" aria-hidden="true"></ul>
+</section>
+<div class="wcur" id="wcur" aria-hidden="true"></div>
+
+<div class="info" id="about">
+  <div class="side fade">About</div>
+  <div class="col">
+    <div class="lede fade">
+      <p>Strategy and craft, working as one. I turn ideas into visual systems that hold together wherever a brand shows up, because a brand isn't finished until it moves. I also mentor the designers coming up next.</p>
+      <ul class="principles">
+        <li><b>Idea before aesthetic.</b></li>
+        <li><b>Systems, not one-offs.</b></li>
+        <li><b>Every frame earns its place.</b></li>
+      </ul>
+    </div>
+
+    <div class="grid stagger">
+      <div>
+        <span class="k">Work Together</span>
+        <p><a class="u" href="mailto:alexpama1000@gmail.com">alexpama1000@gmail.com</a><br><a class="u" href="tel:+639250044706">+63 925 004 4706</a></p>
+        <p>Based in the Philippines</p>
+      </div>
+      <div>
+        <span class="k">Availability</span>
+        <p>Open to full-time, freelance and contract roles.</p>
+        <p class="muted">Open to relocation.</p>
+        <p><a class="u" href="resume.pdf" target="_blank">Résumé (PDF) ↓</a></p>
+      </div>
+      <div class="clients">
+        <span class="k">Worked with</span>
+        <p>LGU Plus, Eden, Eagle Pass Public Health Coalition, Homevibe, AAG Ventures, Boost 360, Khoenix, Nooks</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<section class="block" id="experience">
+  <div class="side fade">Career &amp; Collaborations</div>
+  <div>
+    <h2 class="fade">Six years of turning ideas into brands, across nine teams and studios.</h2>
+    <div class="exp stagger" id="exp"></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="side fade">Creative Scope</div>
+  <div>
+    <details class="more"><summary>Full scope <span>+</span></summary><div class="comp" id="comp"></div></details>
+  </div>
+</section>
+
+<section class="block">
+  <div class="side fade">Recognition</div>
+  <div class="rows stagger">
+    <div><span>Web3 Festival</span><span>Art Exhibitor, 2022</span></div>
+    <div><span>Art Fair Philippines</span><span>Art Exhibitor, 2023</span></div>
+    <div><span>Buena Mano / Tezos</span><span>Featured Artist &amp; Exhibitor, 2023</span></div>
+    <div><span>WSB</span><span>Art Exhibitor, 2023</span></div>
+    <div><span>OBJKT / Tezos</span><span>Featured Artist, 2023</span></div>
+    <div><span>Level Art, Web3 Artist Guild</span><span>Appointed COO, 2023</span></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="side fade">Tools</div>
+  <p class="oneline fade">Photoshop, Illustrator, After Effects, Premiere Pro, Lightroom, InDesign, Figma, Spline, Blender, Higgsfield, Firefly, Runway, Magnific</p>
+</section>
+
+
+
+<footer class="of">
+  <div class="of-mark">Alex Pama<sup>®</sup></div>
+  <div class="of-grid">
+    <div class="of-col of-nav">
+      <span class="of-h">Navigation</span>
+      <div><a href="index.html">Home</a><a href="index.html#work">Work</a><a href="index.html#experience">Experience</a></div>
+      <div><a href="contact.html">Contact</a><a href="resume.pdf" target="_blank">Résumé</a><a href="https://www.behance.net/alexdgreat" target="_blank" rel="noopener">Behance</a></div>
+    </div>
+    <div class="of-col">
+      <span class="of-h">Contact</span>
+      <a href="mailto:alexpama1000@gmail.com">alexpama1000@gmail.com</a>
+      <a href="tel:+639250044706">+63 925 004 4706</a>
+    </div>
+    <div class="of-col">
+      <span class="of-h">Based in</span>
+      <span class="t">Philippines</span>
+      <span class="t">Open to relocation</span>
+    </div>
+  </div>
+  <div class="of-bot"><span>© 2026 Alex Pama®. All Rights Reserved.</span></div>
+</footer>
+
+<div class="pj" id="pj" role="dialog" aria-modal="true" aria-labelledby="pj-title">
+  <div class="pj-bar">
+    <span>Selected work</span>
+    <div class="act"><button type="button" data-step="-1">← Prev</button><button type="button" data-step="1">Next →</button><button type="button" id="pj-close">Close ✕</button></div>
+  </div>
+  <div class="pj-body" id="pj-body">
+  <div class="cs-hero" id="pj-hero"></div>
+  <div class="cs-head">
+    <div><span class="eyebrow" id="pj-cat"></span><h2 id="pj-title"></h2></div>
+  </div>
+  <div class="cs-intro">
+    <div>
+      <div class="pj-copy" id="pj-intro"></div>
+      <div class="pj-meta">
+        <div><span class="k">Role</span><p id="pj-role"></p></div>
+        <div><span class="k">Year</span><p id="pj-year"></p></div>
+        <div><span class="k">Scope</span><p id="pj-scope"></p></div>
+      </div>
+      <ul class="pj-list" id="pj-list"></ul>
+      <a class="pj-link" href="https://www.behance.net/alexdgreat" target="_blank" rel="noopener">View on Behance ↗</a>
+    </div>
+  </div>
+  <div class="cs-gallery" id="pj-gallery"></div>
+  <div class="cs-cta"><a class="u" href="contact.html">Talk to me about a brand, a role or an idea →</a></div>
+  <button type="button" class="cs-next" id="pj-next"><span class="k">Next project</span><b id="pj-next-name"></b><span class="t" id="pj-next-tag"></span></button>
+<footer class="of of-pj">
+  <div class="of-mark">Alex Pama<sup>®</sup></div>
+  <div class="of-grid">
+    <div class="of-col of-nav">
+      <span class="of-h">Navigation</span>
+      <div><a href="index.html">Home</a><a href="index.html#work">Work</a><a href="index.html#experience">Experience</a></div>
+      <div><a href="contact.html">Contact</a><a href="resume.pdf" target="_blank">Résumé</a><a href="https://www.behance.net/alexdgreat" target="_blank" rel="noopener">Behance</a></div>
+    </div>
+    <div class="of-col">
+      <span class="of-h">Contact</span>
+      <a href="mailto:alexpama1000@gmail.com">alexpama1000@gmail.com</a>
+      <a href="tel:+639250044706">+63 925 004 4706</a>
+    </div>
+    <div class="of-col">
+      <span class="of-h">Based in</span>
+      <span class="t">Philippines</span>
+      <span class="t">Open to relocation</span>
+    </div>
+  </div>
+  <div class="of-bot"><span>© 2026 Alex Pama®. All Rights Reserved.</span></div>
+</footer>
+  </div>
+</div>
+
+<script>
+  /* WORK: each project is a card in "Selected work" and a case-study page.
+     img      → card image, e.g. img:"images/eden-cover.jpg"
+     hero     → top image of the case study, e.g. hero:{img:"images/eden-hero.jpg"}
+     gallery  → the image sequence. Leave it out to use the default layout below, or set your own:
+                gallery:[{type:"full",img:"images/eden-1.jpg"},{type:"pair",imgs:["images/eden-2.jpg","images/eden-3.jpg"]}]
+                types: full · wide · center · left · right · pair                                       */
+  const GALLERY = [
+    {type:"center"},{type:"full"},{type:"right"},{type:"left"},
+    {type:"pair"},{type:"wide"},{type:"center"},{type:"full"},{type:"right"}
+  ];
+  const TONES = ["p1","p2","p3","p4","p5","p6"];
+  const ALT = {"images/lgu/logo-stripes.jpg":"LGU+ logo between vertical bands of silver and electric blue","images/lgu/logo-motion.gif":"LGU+ logo animating between its spark and wordmark","images/lgu/logo-grid.jpg":"LGU+ logo construction grid","images/lgu/logo-outline.jpg":"LGU+ wordmark outlines with anchor points","images/p0/logo-gradient.jpg":"{Protocol/} wordmark on a grey to orange gradient","images/p0/logo-outline.jpg":"{Protocol/} wordmark outlines with anchor points","images/p0/mark-grid.jpg":"Protocol Zero bracket and slash mark on its pixel grid","images/p0/mark-orange.png":"Protocol Zero mark in black on electric orange","images/p0/mark-black.png":"Protocol Zero mark in white on black","images/p0/app-icon.jpg":"Protocol Zero app icon on a phone home screen","images/p0/browser-tab.jpg":"Protocol Zero favicon in a browser tab","images/p0/team-of.jpg":"A team of doers, set in heavy extended type","images/lgu/spark-grid.jpg":"LGU+ four-point spark emblem in a grid of variations","images/lgu/building.jpg":"LGU+ signage on a municipal building","images/lgu/tote.jpg":"LGU+ tote bag","images/lgu/id-card.jpg":"LGU+ staff ID card","images/lgu/hoodie.jpg":"LGU+ hoodie","images/lgu/kiosk.jpg":"LGU+ service kiosk in a public hall","images/lgu/tshirt.jpg":"LGU+ t-shirt","images/lgu/phone-home.jpg":"LGU+ app home screen on a phone","images/lgu/dashboard.jpg":"LGU+ leadership dashboard","images/lgu/phone-chat.jpg":"LGU+ app chat screen on a phone","images/ccc/cups.jpg":"Cheeky Chimp Café cups held in someone's arms","images/ccc/logo-full.jpg":"Cheeky Chimp Café full logo","images/ccc/wordmark.webp":"Cheeky Chimp Café wordmark on black","images/ccc/emblem.webp":"C.C.C. globe emblem","images/ccc/mugs.webp":"Three Cheeky Chimp Café mugs","images/ccc/mascot.webp":"Cheeky Chimp mascot holding the C.C.C. key","images/ccc/tee-newspaper.jpg":"Cheeky Chimp Café tee worn while reading a newspaper","images/ccc/tee-cup.jpg":"Cheeky Chimp Café tee with a coffee cup","images/ccc/type-poster.jpg":"Orderly Roasting, Chaotic Energy typography in orange","images/ccc/stickers.jpg":"Cheeky Chimp Café stickers on a laptop","images/ccc/tee-back.webp":"Back of a Cheeky Chimp Café tee","images/ccc/tote.jpg":"Cheeky Chimp Café tote bag","images/ccc/glass.jpg":"Iced drink in a Cheeky Chimp Café glass","images/ccc/storefront.jpg":"Cheeky Chimp Café storefront","images/ccc/poster.jpg":"Cheeky Chimp Café poster"};
+  const WORK = [
+    {title:"LGU Plus",  meta:"Art direction · 2026",       ph:"p1", img:"images/lgu/logo-stripes.jpg",
+     tagline:"Making city hall feel within reach.", credits:[["Client","LGU Plus"],["Industry","Local government"],["Studio","Bacon Solutions"],["Role","Alex Pama, Art Director"],["Discipline","Visual identity, experience design"],["Timeline","3 months, 2026"]],
+     name:"LGU Plus", headline:"Civic service isn't truly modern until every question, concern, and public commitment feels clear, human, and within reach.", role:"Art Director", year:"2026 · 3-month project", scope:"Visual identity, experience design",
+     points:["Creative direction and visual guidance across branding, marketing and digital communication.","Led visual execution and set creative direction for design deliverables.","Guided and mentored junior designers, maintaining design quality.","Oversaw branding, logo design, advertising, collateral and illustration.","Directed motion design, video production, photo editing and 3D animation."],
+     intro:"In local communities where everyday residents and public servants navigate busy offices, scattered notices, and urgent requests, we set out to shape the visual identity and experience design for LGU+. Designed for Philippine local governments, the brand brings calm structure, legibility, and warmth to public service, capturing the drive of cities that want to listen better, respond with care, and show visible progress.",
+     hero:{img:"images/lgu/logo-stripes.jpg"},
+     gallery:[
+       {type:"full",img:"images/lgu/logo-motion.gif"},
+       {type:"full",img:"images/lgu/logo-grid.jpg"},
+       {type:"full",img:"images/lgu/logo-outline.jpg"},
+       {type:"text",head:"Built around everyday trust",text:"Our design direction was shaped by how people actually move through local government, and how public spaces and services earn everyday trust."},
+       {type:"wide",img:"images/lgu/spark-grid.jpg"},
+       {type:"full",img:"images/lgu/building.jpg"},
+       {type:"text",head:"Clarity over clutter",text:"The most defining quality of LGU+ is clarity over clutter. Instead of feeling like heavy paperwork, sprawling menus, or bureaucratic forms, the experience strips away friction so people can find what matters, report what needs attention, and understand where things stand. That same quiet confidence guides both how the brand looks and how the product flows."},
+       {type:"center",img:"images/lgu/tote.jpg"},
+       {type:"pair",imgs:["images/lgu/id-card.jpg","images/lgu/hoodie.jpg"]},
+       {type:"text",head:"Midnight, silver and electric blue",text:"For the visual identity, we anchored the mark in bold, high-contrast balance. Deep midnight black at the center frames the crisp white LGU+ wordmark and its four-point spark emblem, while flanking vertical bands of metallic silver and vibrant electric blue bring rhythm, structure, and energy. The interplay of deep darks, cool silver, and luminous blue feels modern, decisive, and approachable, giving public service a sharper, more contemporary presence."},
+       {type:"full",img:"images/lgu/kiosk.jpg"},
+       {type:"left",img:"images/lgu/tshirt.jpg"},
+       {type:"right",img:"images/lgu/phone-home.jpg"},
+       {type:"text",head:"Calm for the people behind the counter",text:"Across the official workspaces and leadership views, we designed clear visual hierarchy and calm information density. Distinct role views, clean status cues, scannable summaries, and organized evidence checklists help staff and leaders focus on people, priorities, and timelines rather than getting lost in noise."},
+       {type:"wide",img:"images/lgu/dashboard.jpg"},
+       {type:"center",img:"images/lgu/phone-chat.jpg"},
+       {type:"text",head:"Civic pride, built to last",text:"LGU+ stands for more than an interface; it reflects a thoughtful commitment to clearer public communication, gentler service journeys, and civic pride built to last."}
+     ]},
+    {title:"Cheeky Chimp Cafe", meta:"Branding · 2026", ph:"p3", img:"images/ccc/cups.jpg",
+     tagline:"Serious coffee, unserious chimp.", credits:[["Client","Cheeky Chimp Café"],["Industry","Food and beverage"],["Role","Alex Pama, Art Director"],["Discipline","Visual identity, packaging, menu experience"],["Year","2026"]],
+     name:"Cheeky Chimp Café", headline:"Heavy drips, loud laughs, banana twists, and midnight bites. Effortless chaos all day.", role:"Art Director", year:"2026", scope:"Visual identity, packaging, menu experience",
+     points:[],
+     intro:"In everyday routines where people move from morning commutes and busy desks to laid-back evenings with friends, we set out to shape the visual identity, packaging, and menu experience for Cheeky Chimp Café (C.C.C.). Built for a Filipino day-to-night concept that shifts from an energetic morning café to a chill bar at night, the brand brings expressive structure, street-level attitude, and playful warmth, capturing the drive of a space that fuels fast mornings and unwinds unhurried nights.",
+     hero:{img:"images/ccc/cups.jpg"},
+     gallery:[
+       {type:"full",img:"images/ccc/logo-full.jpg"},
+       {type:"text",head:"One brand, day to night",text:"Our design direction was shaped by how people actually shift gears from day to night, and how bold graphics and tactile touchpoints turn a local hangout into a culture of its own."},
+       {type:"pair",imgs:["images/ccc/wordmark.webp","images/ccc/emblem.webp"]},
+       {type:"full",img:"images/ccc/mugs.webp"},
+       {type:"text",head:"Effortless chaos",text:"The most defining quality of C.C.C. is high-energy personality with zero pretension. Instead of feeling stiff or overly precious, the identity pairs punchy streetwear typography and narrative copy with crowd-pleasing Filipino plates, savory-and-sweet banana twists, and drinks made to carry the mood from first sip to last round. That same deliberate rhythm guides both how the brand looks and how the menu flows."},
+       {type:"center",img:"images/ccc/mascot.webp"},
+       {type:"pair",imgs:["images/ccc/tee-newspaper.jpg","images/ccc/tee-cup.jpg"]},
+       {type:"text",head:"Sharp darks, hot orange",text:"For the visual identity, we anchored the mark in sharp, high-contrast tension. Deep darks (Smoky Black #100C0B, Eerie Black #1C1B17, Night #171614 and Eerie Light #282723) ground the system alongside crisp white, while Hot Orange (#EB4604), Orange Wheel (#F77E0D), and Moss (#99A57D) inject heat, movement, and organic balance. Expressive display lettering, the C.C.C. key and primate emblem, and clean coordinate and establishment stamps across tees and cups give the brand a distinct, graphic presence that holds up in motion."},
+       {type:"full",img:"images/ccc/type-poster.jpg"},
+       {type:"full",img:"images/ccc/stickers.jpg"},
+       {type:"text",head:"Built to stick",text:"Cheeky Chimp Café stands for more than a menu; it reflects a thoughtful commitment to lively neighborhood energy, unapologetic flavor, and a day-to-night hangout built to stick."},
+       {type:"pair",imgs:["images/ccc/tee-back.webp","images/ccc/tote.jpg"]},
+       {type:"text",head:"Easy ordering, any hour",text:"In the guest experience, we prioritized instant mood-setting and easy ordering across every hour. Clear AM-to-PM pacing separates morning coffee, espresso, coconut and egg-topped brews, matcha, and frappes from refreshers, Pinoy comfort plates, shareable sides, and evening cocktails and back-bar pours, with banana-inspired twists woven naturally into the lineup."},
+       {type:"wide",img:"images/ccc/glass.jpg"},
+       {type:"left",img:"images/ccc/storefront.jpg"},
+       {type:"right",img:"images/ccc/poster.jpg"},
+       {type:"text",head:"Flavor you can scan",text:"Across the menu and tactile brand touchpoints, we designed scannable structure and unmistakable flavor cues. Distinct day-and-night sections, clear ingredient callouts, calorie percentages, and bold graphic packaging help guests pick what fits the moment without getting lost in noise."},
+       {type:"quote",text:"Fuel for the grind. Chill for the night. Built for everyday chaos."}
+     ]},
+    {title:"Kin Ring",  meta:"Product",                    ph:"p2", img:"images/placeholder/02-kin.webp",
+     name:"Kin Ring", headline:"Full case study coming soon.", role:"TBA", year:"TBA", scope:"TBA",
+     points:[], hero:{img:"images/placeholder/02-kin.webp"}},
+    {title:"Alex and Guenn", meta:"Monogram",              ph:"p3", img:"images/placeholder/03-monogram.jpg",
+     name:"Alex and Guenn", headline:"Full case study coming soon.", role:"TBA", year:"TBA", scope:"TBA",
+     points:[], hero:{img:"images/placeholder/03-monogram.jpg"}},
+    {title:"Bacon Solutions", meta:"Event",                ph:"p4", img:"images/placeholder/04-bacon.jpg",
+     name:"Bacon Solutions", headline:"Full case study coming soon.", role:"TBA", year:"TBA", scope:"TBA",
+     points:[], hero:{img:"images/placeholder/04-bacon.jpg"}},
+    {title:"Protocol 0", meta:"Branding", ph:"p5", img:"images/p0/logo-gradient.jpg", tagline:"A brand that reads like code.", credits:[["Client","Protocol Zero"],["Industry","Software development"],["Role","Alex Pama, Art Director"],["Discipline","Visual identity, digital presence, design system"]], name:"Protocol Zero", headline:"An identity for a developer shop, built from the syntax its engineers write every day.", role:"Art Director", year:"", scope:"Visual identity, digital presence, design system", points:[], intro:"Protocol Zero is a developer shop that turns complex ideas into production-ready software for founders, product leaders and engineering teams. We designed its visual identity, digital presence and design system around one idea: the brand should read like clean code.", hero:{img:"images/p0/logo-gradient.jpg"},
+     gallery:[
+       {type:"full",img:"images/p0/logo-outline.jpg"},
+       {type:"text",head:"Zero clutter",text:"Engineers judge work by what it leaves out. So the brand drops the enterprise jargon and decoration, and leaves room for what clients actually buy: clean code, sound architecture and fast delivery."},
+       {type:"full",img:"images/p0/mark-grid.jpg"},
+       {type:"pair",imgs:["images/p0/mark-orange.png","images/p0/mark-black.png"]},
+       {type:"text",head:"A mark written in code",text:"The mark is two curly brackets and a slash, drawn on a pixel grid. It reads as syntax and as a zero, and it holds its shape from a browser tab to a stage backdrop."},
+       {type:"full",img:"images/p0/app-icon.jpg"},
+       {type:"wide",img:"images/p0/browser-tab.jpg"},
+       {type:"text",head:"Built to scan",text:"Across the site and client tools, modular grids, role views and code-level status cues help teams move from idea to deployment without wading through process."},
+       {type:"full",img:"images/p0/team-of.jpg"},
+       {type:"text",head:"Black, grey and electric orange",text:"Black and dark grey set a dark-mode base, and electric orange is saved for focus and action. Wide, heavy display type carries the headlines while monospaced text handles the detail, like comments in a file."},
+       {type:"quote",text:"Built for builders. Engineered for scale. Executed from zero."}
+     ]},
+    {title:"Azcals",    meta:"Sports branding",            ph:"p6", img:"images/placeholder/06-azcals.jpg",
+     name:"Azcals", headline:"Full case study coming soon.", role:"TBA", year:"TBA", scope:"TBA",
+     points:[], hero:{img:"images/placeholder/06-azcals.jpg"}}
+  ];
+  const art = w => w.img
+    ? `<img src="${w.img}" alt="${w.title}" draggable="false">`
+    : `<div class="ph ${w.ph}"><div class="w">${w.title}<small>${w.meta.split(' · ')[0]}</small></div></div>`;
+  const list=document.getElementById('works-list'), bgEl=document.getElementById('works-bg');
+  const pad2=n=>String(n).padStart(2,'0');
+  bgEl.innerHTML=WORK.map((w,i)=>`<div><div class="wf">${w.img?`<img src="${w.img}" alt="">`:`<div class="ph ${w.ph}"></div>`}</div><p class="wm"><b>${w.title}</b><span>${w.gallery?'View':'Coming soon'}</span></p></div>`).join('');
+  list.innerHTML=WORK.map((w,i)=>`<li><button type="button" class="wk" data-i="${i}" aria-label="Open ${w.name}"><span>${w.title}</span></button></li>`).join('');
+  // The name at the middle of the screen is the active one: italic, white, with its image behind.
+  // The previous image dissolves out (~0.8s); the new one is already underneath.
+  const layers=[...bgEl.children], names=[...list.querySelectorAll('.wk')];
+  let active=-1; const worksEl=document.getElementById('work');
+  function setActive(i){
+    if(i===active) return;
+    const prev=active; active=i;
+    names.forEach((n,j)=>n.classList.toggle('on',j===i));
+    worksEl.classList.toggle('live',i>-1 && !!WORK[i].gallery);
+    if(i>-1) worksEl.setAttribute('aria-label','Open '+WORK[i].name); else worksEl.setAttribute('aria-label','Selected work');
+    curLabel();
+    layers.forEach((l,j)=>l.classList.toggle('on',j===i));
+    if(prev>-1 && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      const p=layers[prev]; p.classList.add('out'); clearTimeout(p._t); p._t=setTimeout(()=>p.classList.remove('out'),350);
+    }
+  }
+  function pickActive(){
+    const mid=innerHeight/2;
+    let i=names.findIndex(n=>{ const r=n.parentElement.getBoundingClientRect(); return r.top<=mid && r.bottom>mid; });
+    // Show an image as soon as the section is on screen: the first project while scrolling in, the last one while scrolling out
+    if(i<0){ const s=worksEl.getBoundingClientRect(); if(s.top<innerHeight && s.bottom>0) i=mid<names[0].parentElement.getBoundingClientRect().top?0:names.length-1; }
+    setActive(i);
+  }
+  let pq=0; const queuePick=()=>{ if(!pq) pq=requestAnimationFrame(()=>{ pq=0; pickActive(); }); };
+  addEventListener('scroll',queuePick,{passive:true}); addEventListener('resize',queuePick); queuePick();
+
+  // Project detail panel
+  const pj=document.getElementById('pj'), $=id=>document.getElementById(id);
+  let cur=0, lastFocus=null;
+  const body=$('pj-body'), RM=matchMedia('(prefers-reduced-motion: reduce)');
+  let swapT=0, pushed=false;
+  const slug=w=>w.title.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+  // Switching projects inside the open panel: fade the body out, swap, fade back in
+  function showProject(i,animate){
+    if(!animate||RM.matches){ renderProject(i); return; }
+    clearTimeout(swapT); body.classList.add('swap');
+    swapT=setTimeout(()=>{ renderProject(i); body.classList.remove('swap'); },280);
+  }
+  const BASE_TITLE=document.title;
+  function renderProject(i){
+    cur=(i+WORK.length)%WORK.length; const w=WORK[cur];
+    $('pj-role').textContent=w.role; $('pj-year').textContent=w.year; $('pj-year').parentElement.hidden=!w.year; $('pj-scope').textContent=w.scope;
+    $('pj-intro').innerHTML=w.intro?`<p>${w.intro}</p>`:'';
+    $('pj-intro').hidden=!w.intro;
+    $('pj-list').innerHTML=w.intro?'':w.points.map(p=>`<li>${p}</li>`).join('');
+    $('pj-list').hidden=!!w.intro;
+    $('pj-title').textContent=w.headline||w.name;
+    $('pj-cat').textContent=w.name;
+    document.title=w.name+' | Alex Pama';
+    const shot=(g,k)=>g.img ? `<img class="lz" src="${g.img}" alt="${ALT[g.img]||w.name+', image '+k}" loading="${k<2?'eager':'lazy'}" onload="this.classList.add('ld')" onerror="this.classList.add('ld')">`
+      : `<div class="ph cs-ph ${k===0?w.ph:TONES[(cur+k)%TONES.length]}"><span>${w.title} · ${k===0?'Hero image':'Image '+String(k).padStart(2,'0')}</span></div>`;
+    $('pj-hero').innerHTML=shot(w.hero||{},0);
+    $('pj-hero').classList.toggle('img',!!w.hero?.img);
+    const fr=(g,k)=>`<div class="fr${g.img?' img':''}">${shot(g,k)}</div>`;
+    let k=0;
+    $('pj-gallery').innerHTML=(w.gallery||GALLERY).map(g=>{
+      if(g.type==='text'||g.type==='quote') return `<div class="cs-b cs-${g.type==='text'?'text':'quote'}">${g.head?`<h3>${g.head}</h3>`:''}<p>${g.text}</p></div>`;
+      if(g.type==='pair'){ const a=++k,b=++k; return `<div class="cs-b cs-pair">${fr(g.imgs?.[0]?{img:g.imgs[0]}:{},a)}${fr(g.imgs?.[1]?{img:g.imgs[1]}:{},b)}</div>`; }
+      const n=++k; return `<div class="cs-b cs-${g.type}">${fr(g,n)}</div>`;
+    }).join('') + (w.credits?`<div class="cs-b cs-credits"><span class="k">Credits</span><dl>${w.credits.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl></div>`:'');
+    $('pj-next-name').textContent=WORK[(cur+1)%WORK.length].name;
+    {const n=WORK[(cur+1)%WORK.length]; $('pj-next-tag').textContent=n.tagline||n.meta+'. Full case study coming soon.';}
+    pj.scrollTop=0;
+    reveal(pj.querySelectorAll('.cs-head,.cs-intro,.cs-b,.cs-next'));
+  }
+  // Open/close behave like page transitions and work with the browser's Back/Forward buttons
+  function openProject(i,push=true){
+    lastFocus=document.activeElement; renderProject(i);
+    pj.classList.add('open'); document.body.classList.add('lock'); $('pj-close').focus({preventScroll:true});
+    if(push){ history.pushState({pj:cur},'','#work/'+slug(WORK[cur])); pushed=true; }
+  }
+  function hideProject(){ document.title=BASE_TITLE; pj.classList.remove('open'); document.body.classList.remove('lock'); lastFocus && lastFocus.focus({preventScroll:true}); }
+  function closeProject(){
+    if(pushed){ history.back(); return; }          // popstate hides it
+    history.replaceState(null,'',location.pathname+location.search); hideProject();
+  }
+  function stepProject(i){ showProject(i,true); history.replaceState({pj:(i+WORK.length)%WORK.length},'','#work/'+slug(WORK[(i+WORK.length)%WORK.length])); }
+  const fromHash=()=>{ const m=location.hash.match(/^#work\/(.+)$/); return m?WORK.findIndex(w=>slug(w)===m[1]):-1; };
+  addEventListener('popstate',e=>{
+    const i=e.state&&e.state.pj!=null?e.state.pj:fromHash();
+    if(i>-1){ if(pj.classList.contains('open')) showProject(i,true); else { openProject(i,false); pushed=!!e.state; } }
+    else if(pj.classList.contains('open')){ pushed=false; hideProject(); }
+  });
+  // Cursor label: follows the mouse with a slight ease, shows "Open <title>" while an image is showing
+  const wcurEl=document.getElementById('wcur'), fine=matchMedia('(hover:hover) and (pointer:fine)');
+  let inWorks=false, mx=0, my=0, cx=0, cy=0, raf=0;
+  function curLabel(){
+    const on=inWorks && active>-1 && fine.matches;
+    if(active>-1) wcurEl.textContent=WORK[active].gallery?'View '+WORK[active].title:'Coming soon';
+    wcurEl.classList.toggle('show',on); worksEl.classList.toggle('cur',on);
+    wcurEl.style.scale=on?'1':'.85';
+  }
+  function follow(){ cx+=(mx-cx)*.22; cy+=(my-cy)*.22; wcurEl.style.transform='translate3d('+cx+'px,'+cy+'px,0) translate(-50%,-50%)';
+    raf=(Math.abs(mx-cx)>.3||Math.abs(my-cy)>.3)?requestAnimationFrame(follow):0; }
+  // The label only shows while the pointer is over the framed image itself
+  const overImg=()=>{ if(active<0) return false; const r=layers[active].querySelector('.wf').getBoundingClientRect(); return mx>=r.left&&mx<=r.right&&my>=r.top&&my<=r.bottom; };
+  worksEl.addEventListener('pointermove',e=>{ if(e.pointerType!=='mouse') return; mx=e.clientX; my=e.clientY;
+    const o=overImg(); if(o!==inWorks){ if(o&&!inWorks){ cx=mx; cy=my; } inWorks=o; curLabel(); } if(!raf) raf=requestAnimationFrame(follow); });
+  worksEl.addEventListener('pointerleave',()=>{ inWorks=false; curLabel(); });
+  addEventListener('scroll',()=>{ const o=overImg(); if(o!==inWorks){ inWorks=o; curLabel(); } },{passive:true});
+  // Clicking the image (or Enter on the section) opens the project currently showing
+  worksEl.addEventListener('click',e=>{ const L=e.target.closest('.works-bg > div'); const i=L&&getComputedStyle(bgEl).position!=='sticky'?layers.indexOf(L):active; if(i>-1 && WORK[i].gallery){ inWorks=false; curLabel(); openProject(i); } });
+  worksEl.addEventListener('keydown',e=>{ if(active>-1 && WORK[active].gallery && (e.key==='Enter'||e.key===' ')){ e.preventDefault(); openProject(active); } });
+  $('pj-close').onclick=closeProject;
+  $('pj-next').onclick=()=>stepProject(cur+1);
+  pj.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>stepProject(cur+ +b.dataset.step));
+  addEventListener('keydown',e=>{
+    if(!pj.classList.contains('open')) return;
+    if(e.key==='Escape') closeProject();
+    if(e.key==='ArrowRight') stepProject(cur+1);
+    if(e.key==='ArrowLeft') stepProject(cur-1);
+  });
+
+  // Reading progress for case studies
+  const prog=document.createElement('div'); prog.className='pj-prog'; pj.after(prog);
+  pj.addEventListener('scroll',()=>{ const m=pj.scrollHeight-pj.clientHeight; prog.style.transform='scaleX('+(m>0?pj.scrollTop/m:0)+')'; },{passive:true});
+
+  // Landing: as the cursor moves over the intro, artwork pops up under it in random order and fades away
+  (function(){
+    const box=$('trail'), zone=box&&box.parentElement;
+    if(!box||!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const SRC=['images/lgu/logo-stripes.jpg','images/lgu/kiosk.jpg','images/lgu/building.jpg','images/lgu/tote.jpg','images/lgu/phone-home.jpg','images/lgu/hoodie.jpg','images/lgu/id-card.jpg','images/lgu/spark-grid.jpg','images/lgu/tshirt.jpg','images/ccc/cups.jpg','images/ccc/type-poster.jpg','images/ccc/mugs.webp','images/ccc/glass.jpg','images/ccc/stickers.jpg','images/ccc/tee-cup.jpg','images/ccc/tote.jpg','images/ccc/storefront.jpg','images/ccc/poster.jpg','images/ccc/mascot.webp','images/placeholder/02-kin.webp','images/placeholder/03-monogram.jpg','images/placeholder/04-bacon.jpg','images/p0/logo-gradient.jpg','images/placeholder/06-azcals.jpg'];
+    let bag=[], last=null, lx=null, ly=null, loaded=false;
+    const next=()=>{ if(!bag.length){ bag=SRC.slice().sort(()=>Math.random()-.5); if(bag[0]===last) bag.push(bag.shift()); } return last=bag.shift(); };
+    const STEP=130, MAX=6;
+    zone.addEventListener('mouseenter',()=>{ if(loaded) return; loaded=true; SRC.forEach(u=>{ const i=new Image(); i.src=u; }); });
+    zone.addEventListener('mousemove',e=>{
+      const r=box.getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top;
+      if(lx!==null && Math.hypot(x-lx,y-ly)<STEP) return;
+      lx=x; ly=y;
+      const im=document.createElement('img'); im.src=next(); im.alt='';
+      im.style.setProperty('--x',x+'px'); im.style.setProperty('--y',y+'px'); im.style.setProperty('--r','0deg');
+      box.appendChild(im);
+      void im.offsetWidth; im.classList.add('in');   // force a frame so the pop-in animates
+      setTimeout(()=>{ im.classList.add('out'); setTimeout(()=>im.remove(),950); },650);
+      const live=box.querySelectorAll('img:not(.out)'); if(live.length>MAX) live[0].classList.add('out');
+    });
+    zone.addEventListener('mouseleave',()=>{ lx=ly=null; });
+  })();
+
+  const JOBS = [
+    ["2026","Bacon Solutions / LGU Plus","Art Director, 3-month project",["Set the creative direction across brand, marketing and digital.","Led design execution and kept quality high across every deliverable.","Mentored junior designers through each stage of the work.","Oversaw identity, logo, advertising, collateral and illustration.","Directed motion, video, photo and 3D animation."]],
+    ["2024–26","Eden","Senior Multimedia Designer",["Created work across brand, advertising, digital and marketing.","Shaped art direction and concepts across multiple projects.","Guided and supported junior designers.","Built brand systems, logos, illustration and ad materials.","Produced motion, video, photo and 3D animation."]],
+    ["2023–24","Eagle Pass Texas Public Health Coalition","Freelance Branding Designer",["Led the rebrand and its new visual identity.","Developed brand concepts, logos and supporting assets.","Designed collateral, ads, illustration and motion.","Edited video and photo for digital channels."]],
+    ["2021–24","Homevibe","Multimedia Designer",["Made digital campaigns that reached millions of engagements.","Designed ad creative, motion and marketing collateral.","Contributed to brand, logo and visual identity.","Directed and produced video for marketing and ads."]],
+    ["2023","AAG Ventures","Freelance Multimedia Designer",["Created work for brand, marketing and advertising.","Designed motion, ads and collateral.","Led video, creative direction, logos and illustration."]],
+    ["2023","Boost 360","Freelance Multimedia Designer",["Designed for international clients.","Created brand, ad creative and collateral.","Delivered motion, illustration, video and UI/UX."]],
+    ["2021","Khoenix","Graphic & UI/UX Designer",["Designed brand, logo concepts and collateral.","Shaped UI/UX for digital platforms.","Produced motion and video."]],
+    ["2020–21","Nooks","E-commerce Graphic Designer",["Designed for e-commerce and digital marketing.","Made brand, ad and promo content across motion, video and photo."]],
+    ["2020","Happy Events","Graphic Designer",["Designed event graphics, with video and photo editing."]]
+  ];
+  document.getElementById('exp').innerHTML = JOBS.map(([y,c,r,pts],i)=>`
+    <div class="job">
+      <button aria-expanded="false"><span class="y">${y}</span><span class="c">${c}</span><span class="r">${r}</span><span class="pl">+</span></button>
+      <div class="b"><div><ul>${pts.map(p=>`<li>${p}</li>`).join('')}</ul></div></div>
+    </div>`).join('');
+  document.querySelectorAll('.job button').forEach(b=>b.onclick=()=>{const o=b.parentElement.classList.toggle('open');b.setAttribute('aria-expanded',o);});
+
+  const COMP = [
+    ["Art Direction & Strategy",["Art Direction","Concept Development","Visual Storytelling","Design Strategy"]],
+    ["Branding & Identity",["Brand Strategy","Branding & Rebranding","Logo Design","Identity Systems","Brand Guidelines","Typography"]],
+    ["Graphic & Visual",["Graphic Design","Illustration","Advertising Design","Packaging Design","Character Design"]],
+    ["Motion, Video & 3D",["Motion Graphics","2D Animation","Video Production","Video & Photo Editing"]],
+    ["Digital & Interactive",["UI/UX Design","Digital Product Design","Interface Design","Digital Advertising","Social Media Creative"]],
+    ["Creative Leadership",["Project Management","Art Supervision","Designer Mentorship","Production Coordination","Quality Control","Client Communication"]]
+  ];
+  document.getElementById('comp').innerHTML = COMP.map(([h,items])=>`<div><span class="k">${h}</span><ul>${items.map(i=>`<li>${i}</li>`).join('')}</ul></div>`).join('');
+
+  /* Reveal on scroll. Elements entering together are staggered; .stagger containers stagger their children.
+     The first batch waits a beat so the nav lands first. */
+  let firstBatch=true; const pending=new Set();
+  function show(hits){
+    if(!hits.length) return;
+    const base=firstBatch?140:0; firstBatch=false;
+    const step=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--stagger'))||80;
+    hits.forEach((el,n)=>{
+      el.style.setProperty('--d',(base+n*step)+'ms');
+      if(el.classList.contains('stagger')) [...el.children].forEach((c,j)=>c.style.setProperty('--d',(base+Math.min(j,8)*step)+'ms'));
+      el.classList.add('in'); io.unobserve(el); pending.delete(el);
+    });
+  }
+  const io=new IntersectionObserver(es=>{
+    show(es.filter(e=>e.isIntersecting).map(e=>e.target));
+  },{threshold:.15});
+  // Anything the page jumped past (anchor links) appears too, without waiting
+  let rq=0;
+  addEventListener('scroll',()=>{ if(rq) return; rq=requestAnimationFrame(()=>{ rq=0;
+    show([...pending].filter(el=>el.getBoundingClientRect().top<innerHeight && !pj.contains(el)));
+  }); },{passive:true});
+  function reveal(els){ els.forEach(el=>{ el.classList.add('fade'); el.classList.remove('in'); el.style.removeProperty('--d'); io.observe(el); }); }
+  document.querySelectorAll('.fade,.stagger').forEach(el=>{ pending.add(el); io.observe(el); });
+
+  // Nav: underline follows the section in view
+  const navLinks=[...document.querySelectorAll('nav a:not(.mark)')];
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{
+    if(!e.isIntersecting) return;
+    navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  }),{rootMargin:'-45% 0px -50% 0px'});
+  ['top','work','experience','contact'].forEach(id=>{const el=document.getElementById(id); el&&spy.observe(el);});
+
+  // Deep link: /#work/lgu-plus opens that project
+  { const i=fromHash(); if(i>-1) openProject(i,false); }
+</script>
+<script>
+  // Fade out before moving to the other page; restore if the browser brings this page back from its cache
+  document.addEventListener('click',e=>{
+    const a=e.target.closest('a'); if(!a||a.target||e.metaKey||e.ctrlKey||e.shiftKey) return;
+    const u=new URL(a.href,location.href); if(u.origin!==location.origin||u.pathname===location.pathname) return;
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault(); document.body.classList.add('leaving'); setTimeout(()=>{location.href=a.href;},260);
+  });
+  addEventListener('pageshow',()=>document.body.classList.remove('leaving'));
+</script>
+</body>
+</html>
